@@ -35,10 +35,6 @@ Thumbs.db
 .env.local
 .env.*.local
 
-# Project specific - agent/veai artifacts
-.veai/
-.tasks/
-
 # Docker
 docker/data/
 docker/logs/
