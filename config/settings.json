@@ -1,0 +1,35 @@
+{
+  "qdrant": {
+    "host": "10.208.15.23",
+    "port": 6333,
+    "collection_name": "kb_articles"
+  },
+  "jira": {
+    "url": "",
+    "username": "",
+    "api_token": "",
+    "jql_query": "project = PROJ AND status != Closed",
+    "max_results": 100,
+    "embedding_fields": ["title", "symptoms", "resolution"],
+    "field_mapping": {
+      "summary": "title",
+      "description": "symptoms",
+      "resolution": "resolution",
+      "customfield_10001": "root_cause",
+      "labels": "tags",
+      "components": "tags"
+    }
+  },
+  "ollama": {
+    "host": "10.208.15.23",
+    "port": 11434,
+    "model": "gemma4:26b-a4b-it-qat"
+  },
+  "embedding_model": {
+    "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  },
+  "search": {
+    "score_threshold": 0.75,
+    "top_k": 5
+  }
+}
